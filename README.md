@@ -29,7 +29,7 @@ A curated list of awesome GPGPU (CUDA/OpenCL/Vulkan) resources
 #### C++
 
 * 💀 [Thrust](https://github.com/NVIDIA/thrust) ⚠️ Archived - The C++ parallel algorithms library [⭐ 5k](https://github.com/NVIDIA/thrust) ⚠️ Archived
-* 🟢 cuda-api-wrappers - Thin, unified, C++-flavored wrappers for the CUDA APIs [⭐ 885](https://github.com/eyalroz/cuda-api-wrappers) ⭐ 904 | 🐛 93 | 🌐 C++ | 📅 2026-11-22
+* 🟢 cuda-api-wrappers - Thin, unified, C++-flavored wrappers for the CUDA APIs [⭐ 885](https://github.com/eyalroz/cuda-api-wrappers) ⭐ 904 | 🐛 93 | 🌐 C++ | 📅 2026-11-29
 
 ### Tutorials
 
@@ -55,7 +55,7 @@ A curated list of awesome GPGPU (CUDA/OpenCL/Vulkan) resources
 
 ### Applications
 
-* 🟢 [Bullet](http://bulletphysics.org/wordpress/) - Real-Time Physics Simulation (Bullet 3 includes the optional work-in-progress GPU pipeline.) [⭐ 14.5k](https://github.com/bulletphysics/bullet3) ⭐ 14,915 | 🐛 444 | 🌐 C++ | 📅 2026-10-09
+* 🟢 [Bullet](http://bulletphysics.org/wordpress/) - Real-Time Physics Simulation (Bullet 3 includes the optional work-in-progress GPU pipeline.) [⭐ 14.5k](https://github.com/bulletphysics/bullet3) ⭐ 14,922 | 🐛 444 | 🌐 C++ | 📅 2026-10-09
 * 🔴 MACE - Deep learning inference framework optimized for mobile heterogeneous computing platforms [⭐ 5k](https://github.com/XiaoMi/mace) ⭐ 5,051 | 🐛 62 | 🌐 C++ | 📅 2024-06-17
 * 🟢 [CLBlast](https://cnugteren.github.io/clblast/clblast.html) - Modern, lightweight, performant and tunable OpenCL BLAS library written in C++11 [⭐ 1.2k](https://github.com/CNugteren/CLBlast) ⭐ 1,204 | 🐛 46 | 🌐 C++ | 📅 2026-11-23
 * 🔴 DeepCL - OpenCL library to train deep convolutional neural networks [⭐ 881](https://github.com/hughperkins/DeepCL) ⭐ 883 | 🐛 33 | 🌐 C++ | 📅 2018-01-05
@@ -85,4 +85,4 @@ Contributions are very welcome. Please read the [contribution guidelines](CONTRI
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
