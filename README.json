@@ -116,10 +116,10 @@
                     "language": "C++",
                     "license": "BSD-3-Clause",
                     "last_commit": "2026-11-12T13:45:03Z",
-                    "open_issues": 341,
+                    "open_issues": 342,
                     "owner": "arrayfire",
                     "repo": "arrayfire",
-                    "stars": 4917,
+                    "stars": 4916,
                     "topics": [
                       "arrayfire",
                       "c",
@@ -183,7 +183,7 @@
                     "open_issues": 32,
                     "owner": "ddemidov",
                     "repo": "vexcl",
-                    "stars": 723,
+                    "stars": 724,
                     "topics": [
                       "c-plus-plus",
                       "cpp11",
@@ -348,7 +348,7 @@
                 "open_issues": 444,
                 "owner": "bulletphysics",
                 "repo": "bullet3",
-                "stars": 14928,
+                "stars": 14933,
                 "topics": [
                   "computer-animation",
                   "game-development",
@@ -404,10 +404,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-23T11:15:48Z",
-                "open_issues": 46,
+                "open_issues": 45,
                 "owner": "CNugteren",
                 "repo": "CLBlast",
-                "stars": 1204,
+                "stars": 1206,
                 "topics": [
                   "blas",
                   "blas-libraries",
@@ -478,7 +478,7 @@
                 "open_issues": 0,
                 "owner": "favreau",
                 "repo": "Sol-R",
-                "stars": 306,
+                "stars": 307,
                 "topics": [
                   "3d",
                   "3d-graphics-engine",
@@ -563,7 +563,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:31:18.431Z",
+    "last_updated": "2026-12-02T12:51:47.141Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A curated list of awesome GPGPU (CUDA/OpenCL/Vulkan) resources",
